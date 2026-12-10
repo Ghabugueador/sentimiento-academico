@@ -1,5 +1,27 @@
 # Clasificación del sentimiento en evaluaciones de artículos científicos en español
 
+Clasifica comentarios de revisión de artículos científicos en español en tres clases de sentimiento con TF-IDF y modelos clásicos de scikit-learn (Regresión Logística, Naive Bayes multinomial y SVM lineal). La partición se hace **por artículo**, para que comentarios del mismo artículo no aparezcan a la vez en entrenamiento y prueba.
+
+## Ejecutar
+
+```powershell
+pip install -r requirements.txt
+.\abrir_notebook.bat
+```
+
+En Linux/macOS: `./abrir_notebook.sh`. El notebook está en `notebooks/sentiment_analysis.ipynb`.
+
+## Resultados en prueba
+
+| Modelo | Accuracy | F1 macro |
+|---|---|---|
+| Regresión Logística | 0.587 | 0.512 |
+| Naive Bayes multinomial | 0.507 | 0.377 |
+| SVM lineal (elegido por CV) | 0.467 | 0.388 |
+| Base: clase mayoritaria | 0.440 | 0.204 |
+
+Métricas completas, matriz de confusión y gráficos en [`resultados/`](resultados/).
+
 ## 4. Metodología y desarrollo
 
 ### 4.1 Dataset y etiquetado
