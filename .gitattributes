@@ -6,3 +6,6 @@
 data/reviews.json -text
 data/articulos_es.csv -text
 data/source.json -text
+
+# El HTML exportado del notebook no cuenta en las estadísticas de lenguaje.
+notebooks/*.html linguist-generated
